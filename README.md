@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/ic-mark.png" width="88" alt="IC.ai">
+<img src="ic-mark.png" width="88" alt="IC.ai">
 
 # Idit Cohen
 

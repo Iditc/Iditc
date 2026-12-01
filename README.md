@@ -5,16 +5,16 @@
 # Idit Cohen
 
 **ML & AI consultant · IC.ai**<br>
-Anomaly detection and AI investigation agents for industrial, semiconductor and security teams
+Anomaly detection and AI agents for industrial and machine data
 
 <a href="mailto:cohenidit10@gmail.com"><img src="https://img.shields.io/badge/Email-cohenidit10%40gmail.com-1F4D3A?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-<a href="https://www.linkedin.com/in/YOUR-LINKEDIN-HANDLE"><img src="https://img.shields.io/badge/LinkedIn-Connect-1F4D3A?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+<a href="https://www.linkedin.com/in/iditcohen"><img src="https://img.shields.io/badge/LinkedIn-Connect-1F4D3A?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 
 </div>
 
 ---
 
-> **I help industrial, semiconductor and security teams detect anomalies in machine data, and investigate them with AI agents that explain what happened.**
+> **I help industrial and semiconductor teams detect anomalies in machine and sensor data, and investigate them with AI agents that explain what happened.** The same approach works on logs and security data.
 
 **Detect + Investigate:** a model spots the anomaly, and an AI agent explains it to the engineer or analyst in plain language.
 
@@ -87,8 +87,8 @@ Real-time air-quality anomaly detection across Israel, with GNNs and LangGraph a
 |:--|:--|:--|
 | **AI Opportunity Workshop** | Your problems mapped to your data, and a prioritized project list | 1–2 days |
 | **Detect + Investigate Pilot** | A detection model, a Grafana dashboard, and an agent that explains every alert | 4–6 weeks |
-| **AI Investigation Agent for SOC** | Natural-language investigation over your logs, with accuracy evaluation | 4–8 weeks |
-| **Fractional Data Scientist** | A senior DS for cyber startups without an in-house team | 1–2 days a week |
+| **AI Investigation Agent for logs** | Plain-language questions over your log or event data, with accuracy evaluation | 4–8 weeks |
+| **Fractional Data Scientist** | A senior data scientist for startups without an in-house team | 1–2 days a week |
 
 ## Tech stack
 
@@ -108,7 +108,7 @@ Real-time air-quality anomaly detection across Israel, with GNNs and LangGraph a
 
 <div align="center">
 
-**Working on anomalies in OT, semiconductor or security data? Let's talk.**<br>
-[cohenidit10@gmail.com](mailto:cohenidit10@gmail.com) · [LinkedIn](https://www.linkedin.com/in/YOUR-LINKEDIN-HANDLE)
+**Working with machine, sensor or log data that knows more than it shows? Let's talk.**<br>
+[cohenidit10@gmail.com](mailto:cohenidit10@gmail.com) · [LinkedIn](https://www.linkedin.com/in/iditcohen)
 
 </div>
